@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anghong Du | University of Birmingham</title>
-<meta name="description" content="Anghong Du, PhD student at the University of Birmingham. Computer vision, foundation model representations, multimodal learning and medical image segmentation.">
+<meta name="description" content="Anghong Du, PhD candidate at the University of Birmingham. Computer vision, foundation model representations, multimodal learning and medical image segmentation.">
 <link rel="canonical" href="https://anghongdu.github.io/">
 <meta property="og:title" content="Anghong Du | University of Birmingham">
 <meta property="og:description" content="Research in computer vision, representation learning, multimodal learning and medical image segmentation.">
 <meta property="og:image" content="https://anghongdu.github.io/assets/images/profile.png">
-<link rel="stylesheet" href="assets/work/academic.css">
+<link rel="stylesheet" href="assets/work/academic.css?v=3">
 </head>
 <body id="top">
 <header>
@@ -18,6 +18,8 @@
 <a href="#about">About</a>
 <a href="#news">News</a>
 <a href="#publications">Publications</a>
+<a href="#experience">Experience</a>
+<a href="#teaching">Teaching</a>
 <a href="#contact">Contact</a>
 </nav>
 </header>
@@ -26,26 +28,29 @@
 <img src="assets/images/profile.png" alt="Anghong Du" width="154" height="154">
 <div>
 <h1>Anghong Du</h1>
-<p>PhD Student<br>School of Engineering<br>University of Birmingham</p>
+<p>PhD Candidate<br>School of Engineering<br>University of Birmingham</p>
 <address>
 <a href="mailto:axd1038@student.bham.ac.uk">axd1038@student.bham.ac.uk</a>
 <a href="https://scholar.google.com/citations?user=TMRAu_kAAAAJ&amp;hl=en">Google Scholar</a>
 <a href="https://github.com/AnghongDu">GitHub</a>
+<a href="https://www.linkedin.com/in/anghong-du-2b861032a/">LinkedIn</a>
 </address>
 </div>
 </aside>
 <div class="content">
 <section id="about">
 <h2>About</h2>
-<p>I am a PhD student in the School of Engineering at the <a href="https://www.birmingham.ac.uk/">University of Birmingham</a>, where I work with <a href="https://thisislezhang.github.io/">Dr. Le Zhang</a>. I joined the group in September 2024.</p>
-<p>My research is in computer vision, with a focus on representation learning in foundation models, multimodal learning and medical image segmentation. I study how visual information is distributed across feature channels and how segmentation models can learn from coarse annotations.</p>
+<p>I am a PhD candidate at the <a href="https://www.birmingham.ac.uk/">University of Birmingham</a>, advised by <a href="https://thisislezhang.github.io/">Dr. Le Zhang</a>. My research focuses on computer vision, representation learning in foundation models, multimodal learning and medical image segmentation.</p>
+<p>Previously, I completed a <a href="https://doi.org/10.17635/lancaster/thesis/2277">master’s by research</a> at Lancaster University, where I studied 3D retinal reconstruction from a single fundus photograph. I received my BEng in Computer Science from Qingdao Agricultural University.</p>
 </section>
 <section id="news">
 <h2>News</h2>
 <ul>
-<li><time datetime="2026-12">Dec 2026</time><span>Our paper <a href="#rare">Rare but Sufficient</a> was accepted at ICLR 2027.</span></li>
-<li><time datetime="2026-12">Dec 2026</time><span>We released the code for <a href="https://github.com/AnghongDu/Rare-but-Sufficient">Rare but Sufficient</a> and <a href="https://github.com/AnghongDu/RefineSeg-MICCAI2025">RefineSeg</a>.</span></li>
-<li><time datetime="2025">2025</time><span>Our paper <a href="#refineseg">RefineSeg</a> was published at MICCAI 2025.</span></li>
+<li><time datetime="2026-12">Dec 2026</time><span><a href="#rare">Rare but Sufficient</a> and <a href="#streamrefine">StreamRefine</a> were accepted at ICLR 2027.</span></li>
+<li><time datetime="2026-11">Nov 2026</time><span>Our <a href="#kpis">KPIs challenge paper</a> appeared in <em>Medical Image Analysis</em>.</span></li>
+<li><time datetime="2025-12">Dec 2025</time><span><a href="https://doi.org/10.1126/science.zjy3i9z"><em>Science</em></a> covered our work on aiXiv.</span></li>
+<li><time datetime="2025">2025</time><span><a href="#refineseg">RefineSeg</a> was accepted at MICCAI 2025.</span></li>
+<li><time datetime="2024">2024</time><span>We placed 6th out of 177 teams in the MICCAI KPIs Challenge.</span></li>
 </ul>
 </section>
 <section id="research">
@@ -57,8 +62,8 @@
 <a class="figure" href="assets/work/rare-fig1.webp"><img src="assets/work/rare-fig1.webp" width="1152" height="496" alt="Figure 1. Diffuse information and rare sparse supports in a frozen encoder."></a>
 <div>
 <h3><a href="https://arxiv.org/abs/2612.14001">Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations</a></h3>
+<p class="venue">ICLR 2027 · Poster</p>
 <p class="authors"><strong>Anghong Du</strong>, Junkai Liu, Le Zhang</p>
-<p class="venue">International Conference on Learning Representations (ICLR), 2027</p>
 <div class="links"><a href="https://arxiv.org/pdf/2612.14001">Paper</a><a href="https://github.com/AnghongDu/Rare-but-Sufficient">Code</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/">Project</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/#overview-video">Video</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/#citation">BibTeX</a></div>
 </div>
 </article>
@@ -66,11 +71,60 @@
 <a class="figure" href="assets/work/refineseg-fig1.webp"><img src="assets/work/refineseg-fig1.webp" width="1152" height="654" alt="Figure 1. RefineSeg architecture with the segmentation U-Net and coarse annotation branches."></a>
 <div>
 <h3><a href="https://doi.org/10.1007/978-3-032-05325-1_44">RefineSeg: Dual Coarse-to-Fine Learning for Medical Image Segmentation</a></h3>
+<p class="venue">MICCAI 2025 · Poster</p>
 <p class="authors"><strong>Anghong Du</strong>, Nay Aung, Theodoros N. Arvanitis, Stefan K. Piechnik, Joao A. C. Lima, Steffen E. Petersen, Le Zhang</p>
-<p class="venue">Medical Image Computing and Computer Assisted Intervention (MICCAI), 2025</p>
 <div class="links"><a href="https://papers.miccai.org/miccai-2025/paper/0555_paper.pdf">Paper</a><a href="https://github.com/AnghongDu/RefineSeg-MICCAI2025">Code</a><a href="https://anghongdu.github.io/RefineSeg-MICCAI2025/?v=2">Project</a><a href="https://anghongdu.github.io/RefineSeg-MICCAI2025/#citation">BibTeX</a></div>
 </div>
 </article>
+<article class="compact" id="streamrefine">
+<div class="journal">ICLR 2027 · Poster</div>
+<div><h3><a href="https://arxiv.org/abs/2612.30016">StreamRefine: Learning When to Stop by Occasionally Continuing in Medical Image Translation</a></h3>
+<p class="authors">Junkai Liu, Xiyuan Wang, <strong>Anghong Du</strong>, Le Zhang</p></div>
+</article>
+<article class="compact" id="kpis">
+<div class="journal">Medical Image Analysis, 2026</div>
+<div><h3><a href="https://doi.org/10.1016/j.media.2026.104234">KPIs 2024 Challenge: Advancing Glomerular Segmentation from Patch- to Slide-Level</a></h3>
+<p class="authors">Ruining Deng, Tianyuan Yao, Yucheng Tang, …, <strong>Anghong Du</strong>, …, Yuankai Huo</p></div>
+</article>
+<article class="compact" id="plant">
+<div class="journal">Frontiers in Plant Science, 2022</div>
+<div><h3><a href="https://doi.org/10.3389/fpls.2022.922797">Symptom Recognition of Disease and Insect Damage Based on Mask R-CNN, Wavelet Transform, and F-RNet</a></h3>
+<p class="authors">He Li, Hongtao Shi, <strong>Anghong Du</strong>, et al.</p></div>
+</article>
+<details id="preprints">
+<summary>Preprints (4)</summary>
+
+<article class="compact" id="groupmedsam">
+<div class="journal">arXiv 2026 · Under review</div>
+<div><h3><a href="https://arxiv.org/abs/2612.14050">GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion</a></h3>
+<p class="authors"><strong>Anghong Du</strong>, Nay Aung, Theodoros N. Arvanitis, et al.</p></div>
+</article>
+<article class="compact" id="prefix">
+<div class="journal">arXiv 2026</div>
+<div><h3><a href="https://arxiv.org/abs/2611.40158">Source or Prefix? Retaining What Helps the Target in Autoregressive 3D Medical Image Translation</a></h3>
+<p class="authors">Junkai Liu, <strong>Anghong Du</strong>, Xiyuan Wang, Le Zhang</p></div>
+</article>
+<article class="compact" id="reportmedsam">
+<div class="journal">arXiv 2026</div>
+<div><h3><a href="https://arxiv.org/abs/2607.14116">ReportMedSAM: Guiding Segmentation Through Radiology Reports</a></h3>
+<p class="authors"><strong>Anghong Du</strong>, Theodoros N. Arvanitis, Colin Watts, Alejandro F. Frangi, Le Zhang</p></div>
+</article>
+<article class="compact" id="aixiv">
+<div class="journal">arXiv 2025</div>
+<div><h3><a href="https://arxiv.org/abs/2508.15126">aiXiv: A Next-Generation Open Access Ecosystem for Scientific Discovery Generated by AI Scientists</a></h3>
+<p class="authors">Pengsong Zhang, Xiang Hu, Guowei Huang, …, <strong>Anghong Du</strong>, …, Xinyu Liu</p></div>
+</article>
+</details>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="role"><div><strong>University of Birmingham</strong><p>Research Assistant · Computer vision and medical AI</p></div><span>Apr 2024 – Present</span></div>
+<div class="role"><div><strong>Wicresoft, China</strong><p>Microsoft Azure AI Services Intern</p></div><span>Dec 2023 – Jan 2024</span></div>
+</section>
+<section id="teaching">
+<h2>Teaching &amp; Academic Service</h2>
+<p>Teaching Assistant for Electrical Engineering and Machine Learning at the University of Birmingham, 2025–present.</p>
+<p>Reviewer for ICLR 2027, CVPR 2025 and MICCAI 2025.</p>
 </section>
 </div>
 </main>
