@@ -1,27 +1,7 @@
-# Minimal Mistakes remote theme starter
+# Anghong Du
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+[Personal website](https://anghongdu.github.io/) · [GitHub profile](https://github.com/AnghongDu) · [Google Scholar](https://scholar.google.com/citations?user=TMRAu_kAAAAJ&hl=en)
 
-Contains basic configuration to get you a site with:
+The site runs on GitHub Pages. Update the biography and selected work in [index.html](index.html). Each publication is an `article` inside the research section. The stylesheet and project illustrations live in [assets/work](assets/work). The profile photo is in [assets/images](assets/images).
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
-
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
-
----
-
-## Troubleshooting
-
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
-
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+The [GitHub profile README](https://github.com/AnghongDu/AnghongDu/blob/main/README.md) also uses the illustrations in this repository. Keep their paths stable when adding new projects.
