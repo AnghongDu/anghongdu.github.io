@@ -31,7 +31,7 @@ section+section{margin-top:30px}
 #news ul{padding:0;list-style:none}
 #news li{display:grid;grid-template-columns:17% 1fr;align-items:baseline;gap:12px;padding:10px 0;font-size:16.5px}
 #news li+li{border-top:1px solid #e6e8ea}
-time{color:#555f68;font-size:14px;font-variant-numeric:tabular-nums}
+time,.award{color:#555f68;font:14px/1.52 Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}
 .heading{gap:14px;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid #d6dce1}
 .heading>a,.links{font-size:14px}
 article{display:grid;grid-template-columns:23% 1fr;align-items:start;gap:24px;padding:20px 0}
@@ -83,7 +83,10 @@ details[open] summary{padding-bottom:12px;border-bottom:1px solid #e6e8ea}
 .role{display:flex;align-items:baseline;justify-content:space-between;gap:8px 20px;font-size:16px;padding:13px 0}
 .role+.role{border-top:1px solid #e6e8ea;padding-bottom:0}
 .role span{font-size:14px;color:#555f68;white-space:nowrap}
-#teaching p{font-size:16px;margin-top:10px}
+#projects h3{font-size:16px;margin-top:12px}
+#projects h3 a{color:#155587}
+#projects p{font-size:15.5px;margin-top:5px}
+#teaching p,#service p{font-size:16px;margin-top:10px}
 @media(min-width:801px){aside{position:sticky;top:22px;align-self:start}}
 @media(max-width:980px){nav{gap:10px 15px;font-size:14px}}
 @media(max-width:800px){.home{display:none}nav{width:100%;justify-content:space-between}}
