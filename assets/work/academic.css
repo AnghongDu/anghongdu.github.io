@@ -34,7 +34,7 @@ section+section{margin-top:30px}
 time,.award{color:#555f68;font:14px/1.52 Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}
 .heading{gap:14px;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid #d6dce1}
 .heading>a,.links{font-size:14px}
-article{display:grid;grid-template-columns:23% 1fr;align-items:start;gap:24px;padding:20px 0}
+article{display:grid;grid-template-columns:27% 1fr;align-items:start;gap:24px;padding:20px 0}
 article+article{border-top:1px solid #e6e8ea}
 .figure{margin-top:4px;align-self:center}
 .figure img{width:100%;height:auto;display:block}
@@ -67,7 +67,7 @@ aside img{width:clamp(78px,22vw,106px);height:auto;aspect-ratio:1;align-self:fle
 address{font-size:13px}address a:first-child{width:100%}
 #news li{grid-template-columns:1fr;gap:2px;font-size:16px}time{font-size:13px}
 article{display:block;padding:17px 0}
-.figure{display:none}
+.figure{display:block;width:min(88%,300px);margin:0 auto 14px}
 h3{font-size:16px}.links{gap:14px}
 }
 nav{gap:12px 24px}
