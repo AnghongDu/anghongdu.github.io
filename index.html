@@ -3,68 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anghong Du · Computer Vision</title>
-<meta name="description" content="Anghong Du, PhD student at the University of Birmingham. Research on foundation model representations, multimodal learning and medical image segmentation.">
+<title>Anghong Du | University of Birmingham</title>
+<meta name="description" content="Anghong Du, PhD student at the University of Birmingham. Computer vision, foundation model representations, multimodal learning and medical image segmentation.">
 <link rel="canonical" href="https://anghongdu.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Anghong Du · Computer Vision">
-<meta property="og:description" content="PhD student at the University of Birmingham working on representation learning in foundation models, multimodal learning and medical image segmentation.">
-<meta property="og:url" content="https://anghongdu.github.io/">
-<meta property="og:image" content="https://anghongdu.github.io/assets/work/anghong.png">
-<link rel="icon" href="assets/work/mark.svg">
-<link rel="stylesheet" href="assets/work/main.css">
+<meta property="og:title" content="Anghong Du | University of Birmingham">
+<meta property="og:description" content="Research in computer vision, representation learning, multimodal learning and medical image segmentation.">
+<meta property="og:image" content="https://anghongdu.github.io/assets/images/profile.png">
+<link rel="stylesheet" href="assets/work/academic.css">
 </head>
 <body id="top">
 <header>
-<a href="#top" class="name"><img src="assets/work/mark.svg" alt="" width="30" height="30">Anghong Du</a>
-<nav aria-label="Main"><a href="#about">About</a><a href="#research">Research</a><a href="#contact">Contact</a></nav>
+<a class="home" href="#top">Anghong Du</a>
+<nav aria-label="Main">
+<a href="#about">About</a>
+<a href="#news">News</a>
+<a href="#publications">Publications</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 <main>
-<section id="about">
-<div class="bio">
-<p class="eyebrow">Computer vision</p>
+<aside id="contact" aria-label="Contact">
+<img src="assets/images/profile.png" alt="Anghong Du" width="154" height="154">
+<div>
 <h1>Anghong Du</h1>
-<p>I'm a PhD student at the University of Birmingham working on <strong>representation learning in foundation models</strong>, <strong>multimodal learning</strong> and <strong>medical image segmentation</strong>. I study what information vision models retain and how to learn precise masks from limited supervision.</p>
-<div class="social">
-<a href="mailto:axd1038@student.bham.ac.uk"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
-<a href="https://scholar.google.com/citations?user=TMRAu_kAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24"><path d="M1 9 12 3l11 6-11 6zM6 12v5q6 6 12 0v-5m4-2v7"/></svg>Google Scholar</a>
-<a href="https://github.com/AnghongDu"><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-14-4 16"/></svg>GitHub</a>
+<p>PhD Student<br>School of Engineering<br>University of Birmingham</p>
+<address>
+<a href="mailto:axd1038@student.bham.ac.uk">axd1038@student.bham.ac.uk</a>
+<a href="https://scholar.google.com/citations?user=TMRAu_kAAAAJ&amp;hl=en">Google Scholar</a>
+<a href="https://github.com/AnghongDu">GitHub</a>
+</address>
 </div>
-</div>
-<div class="portrait"><img src="assets/images/profile.png" alt="Anghong Du" width="736" height="492" fetchpriority="high"></div>
+</aside>
+<div class="content">
+<section id="about">
+<h2>About</h2>
+<p>I am a PhD student in the School of Engineering at the <a href="https://www.birmingham.ac.uk/">University of Birmingham</a>, where I work with <a href="https://thisislezhang.github.io/">Dr. Le Zhang</a>. I joined the group in September 2024.</p>
+<p>My research is in computer vision, with a focus on representation learning in foundation models, multimodal learning and medical image segmentation. I study how visual information is distributed across feature channels and how segmentation models can learn from coarse annotations.</p>
+</section>
+<section id="news">
+<h2>News</h2>
+<ul>
+<li><time datetime="2026-12">Dec 2026</time><span>Our paper <a href="#rare">Rare but Sufficient</a> was accepted at ICLR 2027.</span></li>
+<li><time datetime="2026-12">Dec 2026</time><span>We released the code for <a href="https://github.com/AnghongDu/Rare-but-Sufficient">Rare but Sufficient</a> and <a href="https://github.com/AnghongDu/RefineSeg-MICCAI2025">RefineSeg</a>.</span></li>
+<li><time datetime="2025">2025</time><span>Our paper <a href="#refineseg">RefineSeg</a> was published at MICCAI 2025.</span></li>
+</ul>
 </section>
 <section id="research">
-<div class="section-title">
-<h2>Selected research</h2>
-<a class="out" href="https://scholar.google.com/citations?user=TMRAu_kAAAAJ&amp;hl=en">All publications</a>
+<div class="heading" id="publications">
+<h2>Selected Publications</h2>
+<a href="https://scholar.google.com/citations?user=TMRAu_kAAAAJ&amp;hl=en">Full list</a>
 </div>
-<article>
-<a class="thumb" href="https://anghongdu.github.io/Rare-but-Sufficient/"><img src="assets/work/rare.webp" width="1040" height="584" alt="Four feature maps selected from 384 frozen DINOv3 channels"></a>
+<article id="rare">
+<a class="figure" href="assets/work/rare-fig1.webp"><img src="assets/work/rare-fig1.webp" width="1152" height="496" alt="Figure 1. Diffuse information and rare sparse supports in a frozen encoder."></a>
 <div>
-<div class="meta"><b>ICLR 2027</b><span>Representation learning</span></div>
-<h3><a href="https://anghongdu.github.io/Rare-but-Sufficient/">Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations</a></h3>
+<h3><a href="https://arxiv.org/abs/2612.14001">Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations</a></h3>
 <p class="authors"><strong>Anghong Du</strong>, Junkai Liu, Le Zhang</p>
-<p class="finding">How many channels does a segmentation decoder need? On ACDC, a fresh U-Net trained on just four of 384 frozen DINOv3 channels retains 95.2% of the full decoder’s test Dice.</p>
-<div class="links"><a href="https://arxiv.org/pdf/2612.14001">Paper</a><a href="https://github.com/AnghongDu/Rare-but-Sufficient">Code</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/">Project page</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/#overview-video">Video</a></div>
+<p class="venue">International Conference on Learning Representations (ICLR), 2027</p>
+<div class="links"><a href="https://arxiv.org/pdf/2612.14001">Paper</a><a href="https://github.com/AnghongDu/Rare-but-Sufficient">Code</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/">Project</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/#overview-video">Video</a><a href="https://anghongdu.github.io/Rare-but-Sufficient/#citation">BibTeX</a></div>
 </div>
 </article>
-<article>
-<a class="thumb" href="https://anghongdu.github.io/RefineSeg-MICCAI2025/?v=2"><img src="assets/work/refine.webp" width="1040" height="584" alt="Cardiac MRI, coarse-to-fine learning and the predicted segmentation"></a>
+<article id="refineseg">
+<a class="figure" href="assets/work/refineseg-fig1.webp"><img src="assets/work/refineseg-fig1.webp" width="1152" height="654" alt="Figure 1. RefineSeg architecture with the segmentation U-Net and coarse annotation branches."></a>
 <div>
-<div class="meta"><b>MICCAI 2025</b><span>Medical image segmentation</span></div>
-<h3><a href="https://anghongdu.github.io/RefineSeg-MICCAI2025/?v=2">RefineSeg: Dual Coarse-to-Fine Learning for Medical Image Segmentation</a></h3>
+<h3><a href="https://doi.org/10.1007/978-3-032-05325-1_44">RefineSeg: Dual Coarse-to-Fine Learning for Medical Image Segmentation</a></h3>
 <p class="authors"><strong>Anghong Du</strong>, Nay Aung, Theodoros N. Arvanitis, Stefan K. Piechnik, Joao A. C. Lima, Steffen E. Petersen, Le Zhang</p>
-<p class="finding">RefineSeg learns cardiac MRI segmentation from coarse labels. Four branches model annotation noise during training. At inference, a single U-Net achieves 0.901 mean Dice on ACDC.</p>
-<div class="links"><a href="https://papers.miccai.org/miccai-2025/paper/0555_paper.pdf">Paper</a><a href="https://github.com/AnghongDu/RefineSeg-MICCAI2025">Code</a><a href="https://anghongdu.github.io/RefineSeg-MICCAI2025/?v=2">Project page</a></div>
+<p class="venue">Medical Image Computing and Computer Assisted Intervention (MICCAI), 2025</p>
+<div class="links"><a href="https://papers.miccai.org/miccai-2025/paper/0555_paper.pdf">Paper</a><a href="https://github.com/AnghongDu/RefineSeg-MICCAI2025">Code</a><a href="https://anghongdu.github.io/RefineSeg-MICCAI2025/?v=2">Project</a><a href="https://anghongdu.github.io/RefineSeg-MICCAI2025/#citation">BibTeX</a></div>
 </div>
 </article>
 </section>
-<section id="contact">
-<h2>Contact</h2>
-<div><a class="out" href="mailto:axd1038@student.bham.ac.uk">axd1038@student.bham.ac.uk</a>
-<p>University of Birmingham · Birmingham, UK</p></div>
-</section>
+</div>
 </main>
-<footer><span>© Anghong Du</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
